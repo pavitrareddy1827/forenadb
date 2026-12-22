@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+*.egg-info/
+
+# Node / Next.js
+frontend/node_modules/
+frontend/.next/
+frontend/out/
+
+# Environment & secrets
+.env
+.env.*
+*.pem
+*.key
+
+# Forensic dumps / raw exports / large docs
+*.db
+*.sqlite3
+*.csv
+*.zip
+docs/*.docx
+docs/*.pdf
+.DS_Store
